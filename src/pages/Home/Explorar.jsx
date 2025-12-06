@@ -28,7 +28,7 @@ import {
 } from "lucide-react";
 import Swal from "sweetalert2";
 
-const API_BASE_URL = "http://localhost:5219/";
+const API_BASE_URL = "https://kairos-api-deleon-cwffh5augvctfyb7.westus-01.azurewebsites.net/";
 
 const CITY_OPTIONS = [
   { label: "León", value: "León, Guanajuato", displayTitle: "León, Gto." },
@@ -416,7 +416,7 @@ const Explorar = () => {
                                 <img
                                   src={getImageUrl(
                                     promo.imagen ||
-                                      promo.idLugarNavigation?.imagen
+                                    promo.idLugarNavigation?.imagen
                                   )}
                                   alt={promo.titulo}
                                   style={{
@@ -541,9 +541,9 @@ const Explorar = () => {
                 >
                   {currentPoiData.idLugarNavigation?.descripcion
                     ? currentPoiData.idLugarNavigation.descripcion.substring(
-                        0,
-                        150
-                      ) + "..."
+                      0,
+                      150
+                    ) + "..."
                     : "Descubre este maravilloso lugar en tu próxima visita."}
                 </p>
               </div>
