@@ -82,7 +82,7 @@ const ActividadesReducer = (state, action) => {
   }
 };
 
-const API_BASE_URL = "http://localhost:5219";
+const API_BASE_URL = "https://kairos-api-deleon-cwffh5augvctfyb7.westus-01.azurewebsites.net";
 const API_ACTIVIDADES_URL = `${API_BASE_URL}/api/Actividades`;
 const API_USUARIOS_URL = `${API_BASE_URL}/api/Usuarios`;
 const API_LUGARES_URL = `${API_BASE_URL}/api/Lugares`;
@@ -239,11 +239,11 @@ const MonitorActividadContent = () => {
   const promedioCalificacion =
     totalActividades > 0
       ? (
-          filteredActividades.reduce(
-            (acc, curr) => acc + (curr.calificacion || 0),
-            0
-          ) / totalActividades
-        ).toFixed(1)
+        filteredActividades.reduce(
+          (acc, curr) => acc + (curr.calificacion || 0),
+          0
+        ) / totalActividades
+      ).toFixed(1)
       : 0;
 
   const renderStars = (count) => {
@@ -528,8 +528,8 @@ const MonitorActividadContent = () => {
                               src={getImageUrl(visita.imagenLugar)}
                               className="visit-card-img"
                               onError={(e) =>
-                                (e.target.src =
-                                  "https://via.placeholder.com/300x150?text=Kairos+Lugar")
+                              (e.target.src =
+                                "https://via.placeholder.com/300x150?text=Kairos+Lugar")
                               }
                             />
                             <div className="points-badge">
